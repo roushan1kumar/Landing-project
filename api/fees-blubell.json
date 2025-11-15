@@ -1,0 +1,21 @@
+{
+  "university": "BlueBell University",
+  "fees": {
+    "B.Tech Computer Science": {
+      "min": 85000,
+      "max": 170000,
+      "currency": "INR"
+    },
+    "BSc Data Science": {
+      "min": 60000,
+      "max": 120000,
+      "currency": "INR"
+    },
+    "MBA": {
+      "min": 110000,
+      "max": 260000,
+      "currency": "INR"
+    }
+  },
+  "lastUpdated": "2025-09-15"
+}

@@ -1,0 +1,32 @@
+{
+  "university": "BlueBell University",
+  "overview": "BlueBell University is known for its industry-aligned curriculum and placement support in IT and Business domains.",
+  "courses": [
+    {
+      "name": "B.Tech Computer Science",
+      "duration": "4 years"
+    },
+    {
+      "name": "BSc Data Science",
+      "duration": "3 years"
+    },
+    {
+      "name": "MBA",
+      "duration": "2 years"
+    }
+  ],
+  "placements": {
+    "avgPackage": "5.8 LPA",
+    "topRecruiters": [
+      "Amazon",
+      "Wipro",
+      "Accenture"
+    ]
+  },
+  "facilities": [
+    "Hostels",
+    "Cafeteria",
+    "Incubation Center",
+    "Gym"
+  ]
+}

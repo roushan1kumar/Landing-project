@@ -1,0 +1,57 @@
+{
+  "university": "Aster Private University",
+  "overview": "Aster Private University (APU) is an NAAC A-rated institution offering tech-forward engineering and management programs, project-based learning, and mandatory paid co-ops with over 120 industry partners.",
+  "courses": [
+    {
+      "name": "B.Tech Computer Science (AI & ML)",
+      "duration": "4 years"
+    },
+    {
+      "name": "B.Tech Electronics & Communication",
+      "duration": "4 years"
+    },
+    {
+      "name": "B.Tech Mechanical (Smart Manufacturing)",
+      "duration": "4 years"
+    },
+    {
+      "name": "MBA — Technology Management",
+      "duration": "2 years"
+    },
+    {
+      "name": "Integrated BBA + MBA",
+      "duration": "5 years"
+    }
+  ],
+  "placements": {
+    "avgPackage": "7.4 LPA",
+    "highestPackage": "18 LPA",
+    "topRecruiters": [
+      "TCS",
+      "Infosys",
+      "Cognizant",
+      "Deloitte",
+      "L&T Technology Services"
+    ],
+    "internshipConversion": "94%"
+  },
+  "facilities": [
+    "Smart Hostels with biometric access",
+    "24x7 Central Library & e-resources",
+    "Indoor Sports Dome & Olympic track",
+    "Center for Advanced Research & Prototyping",
+    "Apple-authorised iOS Lab"
+  ],
+  "studentSupport": {
+    "scholarships": [
+      "Merit scholarships up to 100% tuition waiver",
+      "Women in STEM grant of ₹50,000 per year",
+      "Need-based living allowance"
+    ],
+    "careerServices": [
+      "Dedicated placement mentor per cohort",
+      "Global alumni mentoring circles",
+      "Weekly mock interviews with hiring partners"
+    ]
+  }
+}

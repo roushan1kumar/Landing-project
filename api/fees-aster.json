@@ -1,0 +1,21 @@
+{
+  "university": "Aster Private University",
+  "fees": {
+    "B.Tech Computer Science": {
+      "min": 90000,
+      "max": 180000,
+      "currency": "INR"
+    },
+    "B.Tech Electrical": {
+      "min": 80000,
+      "max": 150000,
+      "currency": "INR"
+    },
+    "MBA": {
+      "min": 120000,
+      "max": 300000,
+      "currency": "INR"
+    }
+  },
+  "lastUpdated": "2025-10-01"
+}
